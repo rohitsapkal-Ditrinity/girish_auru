@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font: 15px/1.5 'DM Sans', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--tx);
+  padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px));
+}
+
+h1,
+h2,
+.big {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: 400;
+}
+
+h2 {
+  font-size: 24px;
+  margin: 2px 0 14px;
+  color: var(--dg);
+}
+
+.card h2 {
+  font-size: 18px;
+  margin: 0 0 10px;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.k {
+  color: var(--mu);
+  font-size: 12px;
+}
+
+.v {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.in {
+  color: var(--in);
+}
+
+.ex {
+  color: var(--ex);
+}
+
+button.b {
+  background: var(--p);
+  color: #fff;
+  border: 0;
+  border-radius: 14px;
+  padding: 13px 16px;
+  font: inherit;
+  font-weight: 700;
+  min-height: 50px;
+  cursor: pointer;
+}
+
+button.b.g {
+  background: none;
+  color: var(--p);
+  border: 1px solid var(--sage);
+}
+
+button.sm {
+  min-height: 36px;
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 10px;
+}
+
+button:disabled {
+  opacity: 0.5;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  font: inherit;
+  padding: 12px 14px;
+  border: 1px solid #ddd9cb;
+  border-radius: 12px;
+  background: #FBFAF6;
+  margin: 4px 0 12px;
+  min-height: 48px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--gold);
+  outline-offset: 0;
+  background: #fff;
+}
+
+label {
+  font-size: 13px;
+  color: var(--mu);
+  font-weight: 500;
+}
